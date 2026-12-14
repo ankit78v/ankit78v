@@ -13,6 +13,7 @@ I build practical software across backend services and web applications. I enjoy
 
 ## Selected Projects
 
+- [Delta Trading Bot](https://github.com/ankit78v/delta-trading-bot) — An automated trading system for Delta Exchange India, combining Rust execution and risk controls with Python quantitative strategies and backtesting over gRPC.
 - [Rock Paper Scissors](https://github.com/ankit78v/rock_paper_scissors_rust) — A Rust game built with the Bevy engine.
 - [Rust File Manager](https://github.com/ankit78v/rust-file-manager) — A web-based file manager built with Rust and Actix Web, with file upload, download, preview, and directory browsing.
 - [Gesture Control](https://github.com/ankit78v/gesture-control) — A Python application that uses MediaPipe hand tracking and PyAutoGUI to control the cursor with webcam gestures.
